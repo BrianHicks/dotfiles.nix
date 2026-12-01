@@ -90,6 +90,7 @@
         ../dotfiles/zed
         ../dotfiles/zellij
         ../dotfiles/zoom
+        ../dotfiles/zoxide
         ../dotfiles/zsh
         ../dotfiles/zstd
       ];
