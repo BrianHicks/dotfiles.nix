@@ -80,6 +80,38 @@
         "type": "github"
       }
     },
+    "dang": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796156671,
+        "narHash": "sha256-r8jth2t72oV1r05EW4gu4aLHtuc2T8UwpeSnOiDK/xA=",
+        "owner": "vito",
+        "repo": "dang",
+        "rev": "399d9411df0349cf02d712d106e18f925e1c9218",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vito",
+        "repo": "dang",
+        "type": "github"
+      }
+    },
+    "dang-nvim": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794508956,
+        "narHash": "sha256-Gk/tCMQ1qvIGXbqVAh1lvMN6bAUKcKwZoH5PzRCac7A=",
+        "owner": "vito",
+        "repo": "dang.nvim",
+        "rev": "3eec113847d91900070ab19e852b90ee202a4cd6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vito",
+        "repo": "dang.nvim",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -224,6 +256,8 @@
     "root": {
       "inputs": {
         "crit": "crit",
+        "dang": "dang",
+        "dang-nvim": "dang-nvim",
         "home-manager": "home-manager",
         "learning-opportunities": "learning-opportunities",
         "nixpkgs": "nixpkgs",

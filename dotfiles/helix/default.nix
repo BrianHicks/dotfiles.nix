@@ -1,4 +1,5 @@
-{ pkgs, lib, ... }: {
+{ pkgs, lib, ... }:
+{
   programs.helix = {
     enable = true;
     defaultEditor = true;
@@ -125,7 +126,26 @@
             "codebook"
           ];
         }
+        {
+          name = "dang";
+          scope = "source.dang";
+          injection-regex = "dang";
+          file-types = [ "dang" ];
+          shebangs = [ "dang" ];
+          comment-token = "#";
+          indent = {
+            tab-width = 2;
+            unit = "  ";
+          };
+        }
       ];
     };
+  };
+
+  # dang grammar + queries, built in pkgs/tree-sitter-dang. grammars use the
+  # `.so` extension even on darwin, matching the helix package.
+  xdg.configFile = {
+    "helix/runtime/grammars/dang.so".source = "${pkgs.tree-sitter-dang}/grammars/dang.so";
+    "helix/runtime/queries/dang".source = "${pkgs.tree-sitter-dang}/queries/dang";
   };
 }

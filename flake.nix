@@ -20,6 +20,16 @@
       flake = false;
     };
 
+    dang = {
+      url = "github:vito/dang";
+      flake = false;
+    };
+
+    dang-nvim = {
+      url = "github:vito/dang.nvim";
+      flake = false;
+    };
+
     pi = {
       url = "github:lukasl-dev/pi.nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -29,8 +39,10 @@
   outputs =
     {
       nixpkgs,
-      home-manager,
       crit,
+      dang-nvim,
+      dang,
+      home-manager,
       learning-opportunities,
       pi,
       ...
@@ -48,6 +60,11 @@
         homebrew-sync = final.callPackage ./pkgs/homebrew-sync { };
 
         list-python-tests = final.callPackage ./pkgs/list-python-tests { };
+
+        tree-sitter-dang = pkgs.callPackage ./pkgs/tree-sitter-dang {
+          dang-src = dang;
+          dang-nvim-src = dang-nvim;
+        };
 
         mypy-error-count-score = final.callPackage ./pkgs/mypy-error-count-score { };
 
