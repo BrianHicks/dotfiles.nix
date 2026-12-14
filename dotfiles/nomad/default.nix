@@ -1,4 +1,5 @@
-{ pkgs, lib, ... }: {
-  nixpkgs.config.allowUnfree = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin true;
+{ pkgs, ... }:
+{
+  nixpkgs.config.allowUnfree = true;
   home.packages = [ pkgs.nomad ];
 }

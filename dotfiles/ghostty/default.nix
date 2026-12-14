@@ -1,4 +1,4 @@
-{ pkgs, lib, ... }:
+{ ... }:
 {
   programs.ghostty = {
     enable = true;
@@ -9,8 +9,8 @@
       macos-option-as-alt = true;
     };
 
-    package = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin null;
+    package = null; # Managed by homebrew
   };
 
-  homebrew.formulae = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin [ "ghostty" ];
+  homebrew.formulae = [ "ghostty" ];
 }

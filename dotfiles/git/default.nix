@@ -48,14 +48,13 @@
       ".DS_Store"
     ];
 
-    #signing = {
-    #  key = null;
-    #  signByDefault = true;
+    signing = {
+      key = null;
+      signByDefault = true;
 
-    #  # The gpg2 binary provided by Nix doesn't work with the gpg paths
-    #  # provided by gpg-tools for Mac. Use the thing that's just on the PATH,
-    #  # although I'm not terribly happy with that.
-    #  signer = "gpg";
-    #};
+      # Leave `format` (and so `signer`) unset: git then calls whatever `gpg`
+      # is on the PATH, which is GPG Suite's. The gpg2 binary provided by Nix
+      # doesn't work with the gpg paths provided by gpg-tools for Mac.
+    };
   };
 }

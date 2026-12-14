@@ -1,9 +1,7 @@
-{ lib, pkgs, ... }:
+{ ... }:
 {
-  homebrew = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
+  homebrew = {
     taps = [ "garethgeorge/backrest-tap" ];
     formulae = [ "backrest" ];
   };
-
-  home.packages = lib.mkIf (!pkgs.stdenv.hostPlatform.isDarwin) [ pkgs.backrest ];
 }

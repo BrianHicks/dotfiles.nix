@@ -1,4 +1,4 @@
-{ pkgs, lib, ... }:
+{ ... }:
 {
-  homebrew.formulae = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin [ "steam" ];
+  homebrew.formulae = [ "steam" ];
 }

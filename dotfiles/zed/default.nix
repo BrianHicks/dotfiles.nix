@@ -1,6 +1,6 @@
-{ pkgs, lib, ... }:
+{ pkgs, ... }:
 {
-  homebrew.formulae = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin [ "zed" ];
+  homebrew.formulae = [ "zed" ];
 
   # Needed as global deps for Zed in a work project
   home.packages = [
@@ -12,7 +12,7 @@
   programs.zed-editor = {
     enable = true;
 
-    package = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin null; # Managed by homebrew
+    package = null; # Managed by homebrew
 
     # names: https://github.com/zed-industries/extensions/tree/main/extensions
     extensions = [
