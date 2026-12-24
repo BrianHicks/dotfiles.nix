@@ -194,11 +194,11 @@ The ideal response lets you decide without what feeling (2 of 3)?
 FOMO.
 
 The ideal response lets you decide without what (3 of 3)?
-Distraction and panic.
+Panic.
 ```
 
 Or, where a sentence carries the idea better, as cloze:
 
 ```
-The ideal response is deciding without being {{c1::emotionally affected}}, without {{c2::FOMO}}, and without {{c3::distraction and panic}}.
+The ideal response is deciding without being {{c1::emotionally affected}}, without {{c2::FOMO}}, and without {{c3::panic}}.
 ```

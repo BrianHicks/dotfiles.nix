@@ -21,7 +21,7 @@
 
 ## Deciding (Parrish, *The Great Mental Models*)
 
-- **Run every design, plan and recommendation through the models below.** Name in the plan the ones that changed the answer. Don't list the ones that didn't.
+- **Use the models below when a design, plan or recommendation has real alternatives or is hard to reverse.** Name the ones that changed the answer. Skip them for routine changes.
 
 ### Scoping
 
