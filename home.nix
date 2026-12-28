@@ -33,6 +33,7 @@
           ]
         else if profile == "work" then
           [
+            ./dotfiles/antigravity
             ./dotfiles/claude-code
             ./dotfiles/mcp-work
             ./dotfiles/mypy-type-work
