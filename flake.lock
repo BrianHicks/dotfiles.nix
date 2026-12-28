@@ -165,22 +165,6 @@
         "type": "sourcehut"
       }
     },
-    "learning-opportunities": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797797674,
-        "narHash": "sha256-Fk625+KiItpHFM10JbaxgsY8QE02Eprg++zUqHeHcSs=",
-        "owner": "DrCatHicks",
-        "repo": "learning-opportunities",
-        "rev": "2dee72c8c4a2640d1f8031b1eb3cf534b91b0a93",
-        "type": "github"
-      },
-      "original": {
-        "owner": "DrCatHicks",
-        "repo": "learning-opportunities",
-        "type": "github"
-      }
-    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1797493581,
@@ -259,7 +243,6 @@
         "dang": "dang",
         "dang-nvim": "dang-nvim",
         "home-manager": "home-manager",
-        "learning-opportunities": "learning-opportunities",
         "nixpkgs": "nixpkgs",
         "pi": "pi"
       }

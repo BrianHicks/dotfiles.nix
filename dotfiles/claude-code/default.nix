@@ -2,8 +2,6 @@
 let
   plugins = {
     crit-integration = "${pkgs.crit.src}/integrations/claude-code";
-    learning-opportunities = "${pkgs.learning-opportunities}/learning-opportunities";
-    learning-opportunities-auto = "${pkgs.learning-opportunities}/learning-opportunities-auto";
   };
 in
 {

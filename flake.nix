@@ -15,11 +15,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    learning-opportunities = {
-      url = "github:DrCatHicks/learning-opportunities";
-      flake = false;
-    };
-
     dang = {
       url = "github:vito/dang";
       flake = false;
@@ -43,7 +38,6 @@
       dang-nvim,
       dang,
       home-manager,
-      learning-opportunities,
       pi,
       ...
     }:
@@ -67,9 +61,6 @@
         };
 
         mypy-error-count-score = final.callPackage ./pkgs/mypy-error-count-score { };
-
-        # source only
-        inherit learning-opportunities;
       };
 
       pkgs = import nixpkgs {
