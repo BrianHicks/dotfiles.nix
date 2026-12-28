@@ -65,6 +65,7 @@
         ./dotfiles/hyperfine
         ./dotfiles/jj
         ./dotfiles/json
+        ./dotfiles/kitty
         ./dotfiles/k9s
         ./dotfiles/lazygit
         ./dotfiles/lf
